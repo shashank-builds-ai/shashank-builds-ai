@@ -129,6 +129,21 @@ Forward deployed    ████████████████████
 
 ---
 
+## 🏆 The flex — *numbers, not adjectives*
+
+<div align="center">
+
+| 9 | 390 | 53.9× | 8.71% | +20% / +14% | 7 | $0 |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| AI systems built from scratch | tests, CI green | faster than exact search (HNSW, synthetic) | trainable params (LoRA) | recall / accuracy at Google Maps | microservices, one schema rollout | API keys needed to run everything |
+
+</div>
+
+> Vector database internals, MCP protocol, autodiff + LoRA, agent orchestration, LLM gateway, hybrid RAG, evals, drift, semantic cache — **every layer of the AI stack, built by hand, tested, and running live.**
+
+
+---
+
 ## 🤝 Let's build something that survives production
 
 **Open to:** Forward Deployed Engineer, AI/ML Engineer, and Data Engineer roles where shipping with customers matters as much as the model.
