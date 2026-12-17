@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,55:16233F,100:24365E&height=230&section=header&text=Shashank%20Narayandas&fontSize=46&fontColor=F5F0E1&fontAlignY=36&desc=Data%20%26%20ML%20Engineer%20%C2%B7%20Forward%20Deployed%20AI%20Engineering&descAlignY=56&descSize=17&descColor=C9A227" alt="Shashank Narayandas" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,55:16233F,100:24365E&height=230&section=header&text=Shashank%20Narayandas&fontSize=46&fontColor=F5F0E1&fontAlignY=36&desc=Data%20and%20ML%20Engineer%20%C2%B7%20Forward%20Deployed%20AI%20Engineering&descAlignY=56&descSize=17&descColor=C9A227" alt="Shashank Narayandas" width="100%"/>
 
 <a href="https://www.linkedin.com/in/shashank-ai-ml"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:shashank.n.aiml@gmail.com"><img src="https://img.shields.io/badge/Email-shashank.n.aiml%40gmail.com-C9A227?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -88,7 +88,7 @@ class Shashank:
 <img src="https://github-readme-stats.vercel.app/api?username=shashank-builds-ai&show_icons=true&count_private=true&theme=transparent&title_color=C9A227&text_color=8B949E&icon_color=C9A227&hide_border=true" alt="GitHub stats" height="165"/>
 <img src="https://streak-stats.demolab.com?user=shashank-builds-ai&theme=transparent&ring=C9A227&fire=C9A227&currStreakLabel=C9A227&sideLabels=8B949E&dates=8B949E&hide_border=true" alt="GitHub streak" height="165"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shashank-builds-ai&bg_color=0B1220&color=F5F0E1&line=C9A227&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20activity" alt="Contribution activity graph" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashank-builds-ai&layout=compact&theme=transparent&title_color=C9A227&text_color=8B949E&hide_border=true" alt="Top languages" height="165"/>
 
 </div>
 
