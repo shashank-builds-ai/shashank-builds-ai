@@ -129,19 +129,6 @@ Forward deployed    ████████████████████
 
 ---
 
-## 📈 Proof of work — *GitHub activity*
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=shashank-builds-ai&show_icons=true&count_private=true&theme=transparent&title_color=C9A227&text_color=8B949E&icon_color=C9A227&hide_border=true" alt="GitHub stats" height="165"/>
-<img src="https://streak-stats.demolab.com?user=shashank-builds-ai&theme=transparent&ring=C9A227&fire=C9A227&currStreakLabel=C9A227&sideLabels=8B949E&dates=8B949E&hide_border=true" alt="GitHub streak" height="165"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shashank-builds-ai&layout=compact&theme=transparent&title_color=C9A227&text_color=8B949E&hide_border=true" alt="Top languages" height="165"/>
-
-</div>
-
----
-
 ## 🤝 Let's build something that survives production
 
 **Open to:** Forward Deployed Engineer, AI/ML Engineer, and Data Engineer roles where shipping with customers matters as much as the model.
