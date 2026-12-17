@@ -11,10 +11,12 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2600&pause=900&color=C9A227&center=true&vCenter=true&width=760&lines=I+build+production+AI+systems+end+to+end;Agents+%C2%B7+LLM+infrastructure+%C2%B7+RAG+%C2%B7+data+pipelines;Design+for+failure.+Prove+it+with+tests.;Walmart+Global+Tech+%C2%B7+Google+%C2%B7+Microsoft" alt="Typing intro"/>
 
+
+
 <img src="https://img.shields.io/badge/5%20Years-Data%20%2B%20ML%20Engineering-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="5 years"/>
 <img src="https://img.shields.io/badge/Walmart%20%C2%B7%20Google%20%C2%B7%20Microsoft-Shipped%20in%20Production-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="Walmart Google Microsoft"/>
 <img src="https://img.shields.io/badge/%2B20%25%20Recall%20%C2%B7%20%2B14%25%20Accuracy-Google%20Maps%20ML-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="Google Maps metrics"/>
-<img src="https://img.shields.io/badge/135%20Tests-3%20AI%20Systems%20%C2%B7%20CI%20Green-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="135 tests"/>
+<img src="https://img.shields.io/badge/390%20Tests-9%20AI%20Systems%20%C2%B7%20CI%20Green-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="390 tests"/>
 
 </div>
 
@@ -28,7 +30,7 @@ I work in the seat where AI has to survive **real users, real data, and real fai
 class Shashank:
     role = "Data & ML Engineer — Forward Deployed AI Engineering"
     based = "New York, NY"
-    ships = ["agent systems", "LLM gateways", "RAG pipelines", "data platforms"]
+    ships = ["agents", "LLM gateways", "RAG", "vector DBs", "MCP tooling", "LoRA"]
     principles = ["design for failure", "human-in-the-loop where it matters",
                   "tests + CI + evals", "honest metrics, no vaporware"]
     currently = "building in public — one tested improvement every day"
@@ -36,9 +38,7 @@ class Shashank:
 
 | 🧭 Ship end to end | 🛡️ Design for failure | 🔬 Prove it works |
 | :--- | :--- | :--- |
-| Discovery → contracts → pipelines → agents → APIs → observability | Fallback routing, circuit breakers, idempotency, audit trails, approval gates | 135 tests across featured systems, CI green, evals with labelled sample data |
-
----
+| Discovery → contracts → pipelines → agents → APIs → observability | Fallback routing, circuit breakers, idempotency, audit trails, approval gates | 390 tests across 9 systems, CI green, evals with labelled sample data |
 
 ### 🧠 How I architect AI systems
 
@@ -86,6 +86,12 @@ flowchart LR
 | 🤖 [**Agent Orchestration System**](https://github.com/shashank-builds-ai/agent-orchestration-system) | Supervisor/specialist delegation, validated tool calling, persistent SQLite memory, resumable human approval | **58 tests** · CI ✅ |
 | 🔀 [**LLM Gateway with Fallback Routing**](https://github.com/shashank-builds-ai/llm-gateway-fallback-routing) | Provider failover, circuit breakers, per-team budgets, token-bucket rate limits, Prometheus metrics | **35 tests** · CI ✅ |
 | 🔎 [**RAG Pipeline with Hybrid Search**](https://github.com/shashank-builds-ai/rag-hybrid-search-pipeline) | BM25 + vector retrieval, reciprocal-rank fusion, reranking, verbatim-verified citations, refusal on unsupported questions | **42 tests** · CI ✅ |
+| 🧭 [**HNSW Vector Database**](https://github.com/shashank-builds-ai/hnsw-vector-database) | ANN graph index from scratch, metadata filtering, persistence, recall benchmark vs exact (0.955 @10k, 53.9× faster, synthetic) | **50 tests** · CI ✅ |
+| 🔌 [**MCP Server Toolkit**](https://github.com/shashank-builds-ai/mcp-server-toolkit) | Model Context Protocol server + client from scratch — JSON-RPC, tools/resources/prompts, stdio + HTTP | **46 tests** · CI ✅ |
+| 🎛️ [**LoRA Fine-Tuning from Scratch**](https://github.com/shashank-builds-ai/lora-finetuning-from-scratch) | Hand-written autodiff, tiny transformer in NumPy, frozen-base LoRA adapters, merge/unmerge | **36 tests** · CI ✅ |
+| 🧪 [**LLM Eval Harness**](https://github.com/shashank-builds-ai/llm-eval-harness) | Pluggable scorers, regression comparison between runs, JSON/HTML reports, CI exit codes | **59 tests** · CI ✅ |
+| 📡 [**ML Drift Detection Monitor**](https://github.com/shashank-builds-ai/ml-drift-detection-monitor) | PSI / KS / Jensen-Shannon from scratch, schema + missing drift, alerting reports | **34 tests** · CI ✅ |
+| ⚡ [**Semantic Cache for LLMs**](https://github.com/shashank-builds-ai/semantic-cache-llm) | Embedding cache, similarity threshold, TTL/LRU, namespace isolation, cost-saved stats | **30 tests** · CI ✅ |
 | 🖥️ [**Interactive Projects Website**](https://shashank-builds-ai.github.io/interactive-projects-website/) | Live browser simulations — kill a provider, approve an agent step, watch retrieval rank | [**Try the demos →**](https://shashank-builds-ai.github.io/interactive-projects-website/) |
 
 > Every featured system runs **offline with no API keys**, so you can clone, test, and break it yourself in minutes.
