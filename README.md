@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2600&pause=900&color=C9A227&center=true&vCenter=true&width=760&lines=I+build+production+AI+systems+end+to+end;Agents+%C2%B7+LLM+infrastructure+%C2%B7+RAG+%C2%B7+data+pipelines;Design+for+failure.+Prove+it+with+tests.;Walmart+Global+Tech+%C2%B7+Google+%C2%B7+Microsoft" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2600&pause=900&color=C9A227&center=true&vCenter=true&width=760&lines=Nine+AI+systems.+Built+from+scratch.+Running+live.;Search+at+graph+speed+%C2%B7+Answers+with+receipts;Design+for+failure.+Prove+it+with+390+tests.;Walmart+Global+Tech+%C2%B7+Google+%C2%B7+Microsoft" alt="Typing intro"/>
 
 
 
@@ -22,7 +22,7 @@
 
 ---
 
-## ⚡ Forward Deployed, by default
+## ⚡ Forward Deployed, by default — *ship where it matters*
 
 I work in the seat where AI has to survive **real users, real data, and real failure modes** — discovery with stakeholders, data contracts, pipelines, agents and models, APIs, observability, and iteration after launch. Five years across **Walmart Global Tech, Google, and Microsoft** shipping streaming systems, ML detection, and LLM-powered tooling.
 
@@ -40,7 +40,7 @@ class Shashank:
 | :--- | :--- | :--- |
 | Discovery → contracts → pipelines → agents → APIs → observability | Fallback routing, circuit breakers, idempotency, audit trails, approval gates | 390 tests across 9 systems, CI green, evals with labelled sample data |
 
-### 🧠 How I architect AI systems
+### 🧠 Built in layers — *how I architect AI systems*
 
 ```mermaid
 flowchart LR
@@ -69,7 +69,7 @@ flowchart LR
 
 ---
 
-## 🚀 Featured systems
+## 🚀 Nine systems. Built from scratch. Running live.
 
 <div align="center">
 
@@ -83,22 +83,22 @@ flowchart LR
 
 | System | What it demonstrates | Proof |
 | :--- | :--- | :--- |
-| 🤖 [**Agent Orchestration System**](https://github.com/shashank-builds-ai/agent-orchestration-system) | Supervisor/specialist delegation, validated tool calling, persistent SQLite memory, resumable human approval | **58 tests** · CI ✅ |
-| 🔀 [**LLM Gateway with Fallback Routing**](https://github.com/shashank-builds-ai/llm-gateway-fallback-routing) | Provider failover, circuit breakers, per-team budgets, token-bucket rate limits, Prometheus metrics | **35 tests** · CI ✅ |
-| 🔎 [**RAG Pipeline with Hybrid Search**](https://github.com/shashank-builds-ai/rag-hybrid-search-pipeline) | BM25 + vector retrieval, reciprocal-rank fusion, reranking, verbatim-verified citations, refusal on unsupported questions | **42 tests** · CI ✅ |
-| 🧭 [**HNSW Vector Database**](https://github.com/shashank-builds-ai/hnsw-vector-database) | ANN graph index from scratch, metadata filtering, persistence, recall benchmark vs exact (0.955 @10k, 53.9× faster, synthetic) | **50 tests** · CI ✅ |
-| 🔌 [**MCP Server Toolkit**](https://github.com/shashank-builds-ai/mcp-server-toolkit) | Model Context Protocol server + client from scratch — JSON-RPC, tools/resources/prompts, stdio + HTTP | **46 tests** · CI ✅ |
-| 🎛️ [**LoRA Fine-Tuning from Scratch**](https://github.com/shashank-builds-ai/lora-finetuning-from-scratch) | Hand-written autodiff, tiny transformer in NumPy, frozen-base LoRA adapters, merge/unmerge | **36 tests** · CI ✅ |
-| 🧪 [**LLM Eval Harness**](https://github.com/shashank-builds-ai/llm-eval-harness) | Pluggable scorers, regression comparison between runs, JSON/HTML reports, CI exit codes | **59 tests** · CI ✅ |
-| 📡 [**ML Drift Detection Monitor**](https://github.com/shashank-builds-ai/ml-drift-detection-monitor) | PSI / KS / Jensen-Shannon from scratch, schema + missing drift, alerting reports | **34 tests** · CI ✅ |
-| ⚡ [**Semantic Cache for LLMs**](https://github.com/shashank-builds-ai/semantic-cache-llm) | Embedding cache, similarity threshold, TTL/LRU, namespace isolation, cost-saved stats | **30 tests** · CI ✅ |
+| 🤖 *A Crew That Asks Before It Acts* — [**Agent Orchestration System**](https://github.com/shashank-builds-ai/agent-orchestration-system) | Supervisor/specialist delegation, validated tool calling, persistent SQLite memory, resumable human approval | **58 tests** · CI ✅ |
+| 🔀 *When Providers Fail, Traffic Doesn't* — [**LLM Gateway with Fallback Routing**](https://github.com/shashank-builds-ai/llm-gateway-fallback-routing) | Provider failover, circuit breakers, per-team budgets, token-bucket rate limits, Prometheus metrics | **35 tests** · CI ✅ |
+| 🔎 *Answers With Receipts* — [**RAG Pipeline with Hybrid Search**](https://github.com/shashank-builds-ai/rag-hybrid-search-pipeline) | BM25 + vector retrieval, reciprocal-rank fusion, reranking, verbatim-verified citations, refusal on unsupported questions | **42 tests** · CI ✅ |
+| 🧭 *Search at Graph Speed* — [**HNSW Vector Database**](https://github.com/shashank-builds-ai/hnsw-vector-database) | ANN graph index from scratch, metadata filtering, persistence, recall benchmark vs exact (0.955 @10k, 53.9× faster, synthetic) | **50 tests** · CI ✅ |
+| 🔌 *The Protocol Layer for Agents* — [**MCP Server Toolkit**](https://github.com/shashank-builds-ai/mcp-server-toolkit) | Model Context Protocol server + client from scratch — JSON-RPC, tools/resources/prompts, stdio + HTTP | **46 tests** · CI ✅ |
+| 🎛️ *Fine-Tuning, Down to the Gradient* — [**LoRA Fine-Tuning from Scratch**](https://github.com/shashank-builds-ai/lora-finetuning-from-scratch) | Hand-written autodiff, tiny transformer in NumPy, frozen-base LoRA adapters, merge/unmerge | **36 tests** · CI ✅ |
+| 🧪 *Ship Models Like Software* — [**LLM Eval Harness**](https://github.com/shashank-builds-ai/llm-eval-harness) | Pluggable scorers, regression comparison between runs, JSON/HTML reports, CI exit codes | **59 tests** · CI ✅ |
+| 📡 *Catch the Shift Before It Costs You* — [**ML Drift Detection Monitor**](https://github.com/shashank-builds-ai/ml-drift-detection-monitor) | PSI / KS / Jensen-Shannon from scratch, schema + missing drift, alerting reports | **34 tests** · CI ✅ |
+| ⚡ *Never Pay for the Same Answer Twice* — [**Semantic Cache for LLMs**](https://github.com/shashank-builds-ai/semantic-cache-llm) | Embedding cache, similarity threshold, TTL/LRU, namespace isolation, cost-saved stats | **30 tests** · CI ✅ |
 | 🖥️ [**Interactive Projects Website**](https://shashank-builds-ai.github.io/interactive-projects-website/) | Live browser simulations — kill a provider, approve an agent step, watch retrieval rank | [**Try the demos →**](https://shashank-builds-ai.github.io/interactive-projects-website/) |
 
 > Every featured system runs **offline with no API keys**, so you can clone, test, and break it yourself in minutes.
 
 ---
 
-## 🏢 Experience highlights
+## 🏢 Shipped in production — *experience highlights*
 
 - **Walmart Global Tech — Data & ML Engineer (contract):** orchestration pipeline for US/Canada store-planning data; atomic single-run routing, lineage, deterministic ordering, shared data contracts across seven microservices, staged backward-compatible schema rollouts with validation and rollback.
 - **Google — ML Engineer (contract):** Google Maps lane-churn detection (**+20% recall, +14% accuracy**), LLM-based detection, Flume streaming.
@@ -106,7 +106,7 @@ flowchart LR
 
 ---
 
-## 🧰 Toolbox
+## 🧰 The toolbox — *depth, not logos*
 
 <div align="center">
 
@@ -129,7 +129,7 @@ Forward deployed    ████████████████████
 
 ---
 
-## 📈 GitHub activity
+## 📈 Proof of work — *GitHub activity*
 
 <div align="center">
 
@@ -142,7 +142,7 @@ Forward deployed    ████████████████████
 
 ---
 
-## 🤝 Let's build
+## 🤝 Let's build something that survives production
 
 **Open to:** Forward Deployed Engineer, AI/ML Engineer, and Data Engineer roles where shipping with customers matters as much as the model.
 
