@@ -11,6 +11,11 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2600&pause=900&color=C9A227&center=true&vCenter=true&width=760&lines=I+build+production+AI+systems+end+to+end;Agents+%C2%B7+LLM+infrastructure+%C2%B7+RAG+%C2%B7+data+pipelines;Design+for+failure.+Prove+it+with+tests.;Walmart+Global+Tech+%C2%B7+Google+%C2%B7+Microsoft" alt="Typing intro"/>
 
+<img src="https://img.shields.io/badge/5%20Years-Data%20%2B%20ML%20Engineering-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="5 years"/>
+<img src="https://img.shields.io/badge/Walmart%20%C2%B7%20Google%20%C2%B7%20Microsoft-Shipped%20in%20Production-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="Walmart Google Microsoft"/>
+<img src="https://img.shields.io/badge/%2B20%25%20Recall%20%C2%B7%20%2B14%25%20Accuracy-Google%20Maps%20ML-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="Google Maps metrics"/>
+<img src="https://img.shields.io/badge/135%20Tests-3%20AI%20Systems%20%C2%B7%20CI%20Green-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="135 tests"/>
+
 </div>
 
 ---
@@ -32,6 +37,35 @@ class Shashank:
 | 🧭 Ship end to end | 🛡️ Design for failure | 🔬 Prove it works |
 | :--- | :--- | :--- |
 | Discovery → contracts → pipelines → agents → APIs → observability | Fallback routing, circuit breakers, idempotency, audit trails, approval gates | 135 tests across featured systems, CI green, evals with labelled sample data |
+
+---
+
+### 🧠 How I architect AI systems
+
+```mermaid
+flowchart LR
+    A[📥 Data sources] --> B[🔒 Data contracts<br/>schema evolution]
+    B --> C[🌊 Streaming / batch<br/>pipelines]
+    C --> D[🤖 Agents + LLM gateway<br/>fallback · budgets · limits]
+    D --> E[🔎 Hybrid retrieval<br/>BM25 + vectors + rerank]
+    E --> F[✅ Grounded answers<br/>verified citations]
+    D --> G[🧑‍⚖️ Human-in-the-loop<br/>approval gates]
+    F --> H[📊 Observability<br/>metrics · audit · evals]
+    G --> H
+    H -->|iterate with users| A
+```
+
+<details>
+<summary><b>🔍 Deep dive — what “production-grade” means in my repos</b></summary>
+
+<br/>
+
+- **Agents that can be trusted:** validated tool registry with allow-lists, timeouts and retries; every run persisted with an audit trail; risky steps pause for human approve / reject / edit and resume from stored state.
+- **LLM infra that survives outages:** ordered provider fallback, three-state circuit breakers, reservation-based budget settlement (exact-once), per-team keys and token-bucket rate limits, Prometheus metrics.
+- **RAG that doesn't hallucinate quietly:** BM25 + vector retrieval fused with reciprocal-rank fusion, transparent reranking, answers built from verbatim-verified citations — and a refusal when the corpus doesn't support the question.
+- **Data platforms that don't break consumers:** shared contracts, deterministic ordering, lineage, soft-delete history, staged backward-compatible schema rollouts with validation windows and rollback.
+
+</details>
 
 ---
 
@@ -78,6 +112,14 @@ class Shashank:
 **Data:** streaming/batch pipelines · ETL/ELT · data contracts & schema evolution · GCP Pub/Sub · Flume
 **AI/ML:** LLMs & agents · RAG & hybrid retrieval · NLP · evals & citation verification
 **Platform:** GCP · AWS (Lambda, S3, RDS, SQS) · Azure · Kubernetes · Docker · CI/CD · FastAPI
+
+```text
+AI / LLM systems    ████████████████████  agents · gateways · RAG · evals
+Data engineering    ████████████████████  streaming · contracts · pipelines
+ML in production    ██████████████████░░  detection · NLP · model serving
+Cloud & platform    █████████████████░░░  GCP · AWS · Azure · K8s · CI/CD
+Forward deployed    ████████████████████  discovery → ship → iterate with users
+```
 
 ---
 
