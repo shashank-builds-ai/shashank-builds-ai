@@ -9,14 +9,14 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2600&pause=900&color=C9A227&center=true&vCenter=true&width=760&lines=Nine+AI+systems.+Built+from+scratch.+Running+live.;Search+at+graph+speed+%C2%B7+Answers+with+receipts;Design+for+failure.+Prove+it+with+478+tests.;Walmart+Global+Tech+%C2%B7+Google+%C2%B7+Microsoft" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2600&pause=900&color=C9A227&center=true&vCenter=true&width=760&lines=24+systems.+Built+from+scratch.+Running+live.;AI+%C2%B7+Banking+%C2%B7+Healthcare+%C2%B7+Hardware;Design+for+failure.+Prove+it+with+1%2C301+tests.;Walmart+Global+Tech+%C2%B7+Google+%C2%B7+Microsoft" alt="Typing intro"/>
 
 
 
 <img src="https://img.shields.io/badge/5%20Years-Data%20%2B%20ML%20Engineering-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="5 years"/>
 <img src="https://img.shields.io/badge/Walmart%20%C2%B7%20Google%20%C2%B7%20Microsoft-Shipped%20in%20Production-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="Walmart Google Microsoft"/>
 <img src="https://img.shields.io/badge/%2B20%25%20Recall%20%C2%B7%20%2B14%25%20Accuracy-Google%20Maps%20ML-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="Google Maps metrics"/>
-<img src="https://img.shields.io/badge/478%20Tests-9%20AI%20Systems%20%C2%B7%20CI%20Green-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="478 tests"/>
+<img src="https://img.shields.io/badge/1%2C301%20Tests-24%20Systems%20%C2%B7%20CI%20Green-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="1301 tests"/>
 
 </div>
 
@@ -38,7 +38,7 @@ class Shashank:
 
 | 🧭 Ship end to end | 🛡️ Design for failure | 🔬 Prove it works |
 | :--- | :--- | :--- |
-| Discovery → contracts → pipelines → agents → APIs → observability | Fallback routing, circuit breakers, idempotency, audit trails, approval gates | 478 tests across 9 systems, CI green, evals with labelled sample data |
+| Discovery → contracts → pipelines → agents → APIs → observability | Fallback routing, circuit breakers, idempotency, audit trails, approval gates | 1,301 tests across 24 systems, CI green, evals with labelled sample data |
 
 ### 🧠 Built in layers — *how I architect AI systems*
 
@@ -69,7 +69,7 @@ flowchart LR
 
 ---
 
-## 🚀 Nine systems. Built from scratch. Running live.
+## 🚀 24 systems. Built from scratch. Running live.
 
 <div align="center">
 
@@ -83,16 +83,54 @@ flowchart LR
 
 | System | What it demonstrates | Proof |
 | :--- | :--- | :--- |
-| 🤖 *A Crew That Asks Before It Acts* — [**Agent Orchestration System**](https://github.com/shashank-builds-ai/agent-orchestration-system) | Supervisor/specialist delegation, validated tool calling, persistent SQLite memory, resumable human approval | **59 tests** · CI ✅ |
-| 🔀 *When Providers Fail, Traffic Doesn't* — [**LLM Gateway with Fallback Routing**](https://github.com/shashank-builds-ai/llm-gateway-fallback-routing) | Provider failover, circuit breakers, per-team budgets, token-bucket rate limits, Prometheus metrics | **35 tests** · CI ✅ |
-| 🔎 *Answers With Receipts* — [**RAG Pipeline with Hybrid Search**](https://github.com/shashank-builds-ai/rag-hybrid-search-pipeline) | BM25 + vector retrieval, reciprocal-rank fusion, reranking, verbatim-verified citations, refusal on unsupported questions | **42 tests** · CI ✅ |
+| 🤖 *A Crew That Asks Before It Acts* — [**Agent Orchestration System**](https://github.com/shashank-builds-ai/agent-orchestration-system) | Supervisor/specialist delegation, validated tool calling, persistent SQLite memory, resumable human approval | **68 tests** · CI ✅ |
+| 🔀 *When Providers Fail, Traffic Doesn't* — [**LLM Gateway with Fallback Routing**](https://github.com/shashank-builds-ai/llm-gateway-fallback-routing) | Provider failover, circuit breakers, per-team budgets, token-bucket rate limits, Prometheus metrics | **43 tests** · CI ✅ |
+| 🔎 *Answers With Receipts* — [**RAG Pipeline with Hybrid Search**](https://github.com/shashank-builds-ai/rag-hybrid-search-pipeline) | BM25 + vector retrieval, reciprocal-rank fusion, reranking, verbatim-verified citations, refusal on unsupported questions | **61 tests** · CI ✅ |
 | 🧭 *Search at Graph Speed* — [**HNSW Vector Database**](https://github.com/shashank-builds-ai/hnsw-vector-database) | ANN graph index from scratch, metadata filtering, persistence, recall benchmark vs exact (0.955 @10k, 53.9× faster, synthetic) | **50 tests** · CI ✅ |
-| 🔌 *The Protocol Layer for Agents* — [**MCP Server Toolkit**](https://github.com/shashank-builds-ai/mcp-server-toolkit) | Model Context Protocol server + client from scratch — JSON-RPC, tools/resources/prompts, stdio + HTTP | **46 tests** · CI ✅ |
-| 🎛️ *Fine-Tuning, Down to the Gradient* — [**LoRA Fine-Tuning from Scratch**](https://github.com/shashank-builds-ai/lora-finetuning-from-scratch) | Hand-written autodiff, tiny transformer in NumPy, frozen-base LoRA adapters, merge/unmerge | **36 tests** · CI ✅ |
-| 🧪 *Ship Models Like Software* — [**LLM Eval Harness**](https://github.com/shashank-builds-ai/llm-eval-harness) | Pluggable scorers, regression comparison between runs, JSON/HTML reports, CI exit codes | **59 tests** · CI ✅ |
-| 📡 *Catch the Shift Before It Costs You* — [**ML Drift Detection Monitor**](https://github.com/shashank-builds-ai/ml-drift-detection-monitor) | PSI / KS / Jensen-Shannon from scratch, schema + missing drift, alerting reports | **34 tests** · CI ✅ |
-| ⚡ *Never Pay for the Same Answer Twice* — [**Semantic Cache for LLMs**](https://github.com/shashank-builds-ai/semantic-cache-llm) | Embedding cache, similarity threshold, TTL/LRU, namespace isolation, cost-saved stats | **30 tests** · CI ✅ |
+| 🔌 *The Protocol Layer for Agents* — [**MCP Server Toolkit**](https://github.com/shashank-builds-ai/mcp-server-toolkit) | Model Context Protocol server + client from scratch — JSON-RPC, tools/resources/prompts, stdio + HTTP | **57 tests** · CI ✅ |
+| 🎛️ *Fine-Tuning, Down to the Gradient* — [**LoRA Fine-Tuning from Scratch**](https://github.com/shashank-builds-ai/lora-finetuning-from-scratch) | Hand-written autodiff, tiny transformer in NumPy, frozen-base LoRA adapters, merge/unmerge | **48 tests** · CI ✅ |
+| 🧪 *Ship Models Like Software* — [**LLM Eval Harness**](https://github.com/shashank-builds-ai/llm-eval-harness) | Pluggable scorers, regression comparison between runs, JSON/HTML reports, CI exit codes | **69 tests** · CI ✅ |
+| 📡 *Catch the Shift Before It Costs You* — [**ML Drift Detection Monitor**](https://github.com/shashank-builds-ai/ml-drift-detection-monitor) | PSI / KS / Jensen-Shannon from scratch, schema + missing drift, alerting reports | **43 tests** · CI ✅ |
+| ⚡ *Never Pay for the Same Answer Twice* — [**Semantic Cache for LLMs**](https://github.com/shashank-builds-ai/semantic-cache-llm) | Embedding cache, similarity threshold, TTL/LRU, namespace isolation, cost-saved stats | **39 tests** · CI ✅ |
 | 🖥️ [**Interactive Projects Website**](https://shashank-builds-ai.github.io/interactive-projects-website/) | Live browser simulations — kill a provider, approve an agent step, watch retrieval rank | [**Try the demos →**](https://shashank-builds-ai.github.io/interactive-projects-website/) |
+
+
+### 🏦 Banking & IAM — *money movement + identity*
+
+| System | What it demonstrates | Proof |
+| :--- | :--- | :--- |
+| 🚨 *Catch the Fraud Before It Settles* — [**Banking Transaction Fraud Engine**](https://github.com/shashank-builds-ai/banking-transaction-fraud-engine) | Streaming scoring, velocity windows, impossible travel, reason codes, idempotent events | **55 tests** · precision 0.942 / recall 0.916 (synthetic) |
+| 📒 *Every Debit Has Its Credit* — [**Double-Entry Ledger Core**](https://github.com/shashank-builds-ai/double-entry-ledger-core) | Balanced journals, atomic idempotent transfers, holds, reversals, point-in-time balances | **60 tests** · property-tested invariant |
+| 🔐 *Explicit Deny Always Wins* — [**IAM Policy Engine**](https://github.com/shashank-builds-ai/iam-policy-engine) | AWS-IAM-style evaluation, conditions, permission boundaries, escalation analyzer, decision traces | **58 tests** |
+| 📱 *Step Up Only When It Smells Wrong* — [**Identity Risk & MFA Engine**](https://github.com/shashank-builds-ai/identity-risk-mfa-engine) | Adaptive auth risk scoring, TOTP from scratch (RFC 6238), session rotation/revocation | **54 tests** · 89.3% attack detection (synthetic) |
+
+### 🏥 Healthcare — *the medical data stack* (synthetic patients only, no PHI)
+
+| System | What it demonstrates | Proof |
+| :--- | :--- | :--- |
+| 🩺 *Clinical Data You Can Actually Trust* — [**FHIR Data Quality Pipeline**](https://github.com/shashank-builds-ai/fhir-data-quality-pipeline) | FHIR R4 validation, code systems, unit normalization, de-identification, cohort export | **58 tests** · 200/200 defects caught |
+| 🧾 *Strip the PHI, Keep the Medicine* — [**Clinical NLP De-identification**](https://github.com/shashank-builds-ai/clinical-nlp-deidentification) | HIPAA Safe Harbor PHI removal, entity extraction, negation + family-history detection | **58 tests** |
+| 🏥 *Who Comes Back in 30 Days?* — [**Readmission Risk Predictor**](https://github.com/shashank-builds-ai/readmission-risk-predictor) | Charlson index, calibrated risk model, fairness slices, per-patient drivers | **56 tests** · 2.5× top-decile lift (synthetic) |
+| 🚑 *Hours Earlier, Without Alarm Fatigue* — [**Sepsis Early Warning Engine**](https://github.com/shashank-builds-ai/sepsis-early-warning-engine) | Streaming vitals, qSOFA/SIRS, alert suppression, escalation | **54 tests** · 89.1% pre-onset sensitivity (synthetic) |
+| 📋 *Evidence Checklists, With Citations* — [**Prior Authorization Pipeline**](https://github.com/shashank-builds-ai/prior-authorization-llm-pipeline) | BM25 policy retrieval, structured extraction, missing-evidence list, human-in-loop | **54 tests** |
+| 💳 *Find the Fraud in 8,946 Claims* — [**Claims Anomaly Detection**](https://github.com/shashank-builds-ai/claims-anomaly-detection) | Upcoding, duplicates, impossible days, unbundling, peer z-scores, $ exposure | **43 tests** · F1 0.972 (synthetic) |
+
+### 🔩 Hardware & Chip — *silicon, simulated honestly*
+
+| System | What it demonstrates | Proof |
+| :--- | :--- | :--- |
+| 🎮 *CUDA Performance, No GPU Required* — [**GPU Kernel Performance Simulator**](https://github.com/shashank-builds-ai/gpu-kernel-performance-simulator) | Occupancy, coalescing, tiling traffic, roofline classification | **59 tests** · 98.2% roofline accuracy (synthetic) |
+| 🌡️ *Drain the GPU Before It Fails* — [**GPU Fleet Telemetry Monitor**](https://github.com/shashank-builds-ai/gpu-fleet-telemetry-monitor) | Thermal/ECC/NVLink fault detection, stragglers, drain recommendations | **57 tests** · 15/15 faults pre-detected (simulated) |
+| 🖥️ *An ISA, Executed Honestly* — [**RISC-V CPU Emulator**](https://github.com/shashank-builds-ai/riscv-cpu-emulator) | RV32I + assembler + 5-stage pipeline timing, hazards, forwarding, CPI | **54 tests** |
+| 🗺️ *Anneal the Floorplan* — [**Chip Floorplan Placer**](https://github.com/shashank-builds-ai/chip-floorplan-placer) | Simulated-annealing EDA placement, HPWL, legalization, congestion grid | **44 tests** · HPWL −65.2% vs random (synthetic) |
+| ✅ *Prove the Testbench Can Fail* — [**Hardware Verification Testbench**](https://github.com/shashank-builds-ai/hardware-verification-testbench) | Constrained-random stimulus, coverage closure, scoreboards, bug injection | **59 tests** · 100% coverage on 3 DUTs |
+
+### 📚 Detailed documentation — *one deep-dive per category*
+
+- 🧠 [**AI Systems**](docs/ai-systems.md) — architecture, algorithms, measured metrics, interview talking points for all 9
+- 🏦 [**Banking & IAM**](docs/banking-iam.md) — fraud, ledger, policy engine, adaptive MFA
+- 🏥 [**Healthcare**](docs/healthcare.md) — FHIR, clinical NLP, readmission, sepsis, prior auth, claims
+- 🔩 [**Hardware & Chip**](docs/hardware-chip.md) — GPU simulation, fleet telemetry, RISC-V, EDA placement, verification
 
 > Every featured system runs **offline with no API keys**, so you can clone, test, and break it yourself in minutes.
 
@@ -133,13 +171,13 @@ Forward deployed    ████████████████████
 
 <div align="center">
 
-| 9 | 478 | 53.9× | 8.71% | +20% / +14% | 7 | $0 |
+| 24 | 1,301 | 53.9× | 8.71% | +20% / +14% | 7 | $0 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| AI systems built from scratch | tests, CI green | faster than exact search (HNSW, synthetic) | trainable params (LoRA) | recall / accuracy at Google Maps | microservices, one schema rollout | API keys needed to run everything |
+| systems built from scratch (AI · banking · healthcare · hardware) | tests | faster than exact search (HNSW, synthetic) | trainable params (LoRA) | recall / accuracy at Google Maps | microservices, one schema rollout | API keys needed to run everything |
 
 </div>
 
-> Vector database internals, MCP protocol, autodiff + LoRA, agent orchestration, LLM gateway, hybrid RAG, evals, drift, semantic cache — **every layer of the AI stack, built by hand, tested, and running live.**
+> Vector database internals, MCP protocol, autodiff + LoRA, agents, gateways, RAG — plus fraud engines, ledgers, IAM, FHIR pipelines, clinical NLP, GPU simulators, a RISC-V emulator and an EDA placer — **24 systems across AI, banking, healthcare and hardware, built by hand, tested, and running live.**
 
 
 ---
