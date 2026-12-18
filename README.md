@@ -9,14 +9,14 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2600&pause=900&color=C9A227&center=true&vCenter=true&width=760&lines=Nine+AI+systems.+Built+from+scratch.+Running+live.;Search+at+graph+speed+%C2%B7+Answers+with+receipts;Design+for+failure.+Prove+it+with+391+tests.;Walmart+Global+Tech+%C2%B7+Google+%C2%B7+Microsoft" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2600&pause=900&color=C9A227&center=true&vCenter=true&width=760&lines=Nine+AI+systems.+Built+from+scratch.+Running+live.;Search+at+graph+speed+%C2%B7+Answers+with+receipts;Design+for+failure.+Prove+it+with+478+tests.;Walmart+Global+Tech+%C2%B7+Google+%C2%B7+Microsoft" alt="Typing intro"/>
 
 
 
 <img src="https://img.shields.io/badge/5%20Years-Data%20%2B%20ML%20Engineering-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="5 years"/>
 <img src="https://img.shields.io/badge/Walmart%20%C2%B7%20Google%20%C2%B7%20Microsoft-Shipped%20in%20Production-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="Walmart Google Microsoft"/>
 <img src="https://img.shields.io/badge/%2B20%25%20Recall%20%C2%B7%20%2B14%25%20Accuracy-Google%20Maps%20ML-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="Google Maps metrics"/>
-<img src="https://img.shields.io/badge/391%20Tests-9%20AI%20Systems%20%C2%B7%20CI%20Green-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="391 tests"/>
+<img src="https://img.shields.io/badge/478%20Tests-9%20AI%20Systems%20%C2%B7%20CI%20Green-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="478 tests"/>
 
 </div>
 
@@ -38,7 +38,7 @@ class Shashank:
 
 | 🧭 Ship end to end | 🛡️ Design for failure | 🔬 Prove it works |
 | :--- | :--- | :--- |
-| Discovery → contracts → pipelines → agents → APIs → observability | Fallback routing, circuit breakers, idempotency, audit trails, approval gates | 391 tests across 9 systems, CI green, evals with labelled sample data |
+| Discovery → contracts → pipelines → agents → APIs → observability | Fallback routing, circuit breakers, idempotency, audit trails, approval gates | 478 tests across 9 systems, CI green, evals with labelled sample data |
 
 ### 🧠 Built in layers — *how I architect AI systems*
 
@@ -133,7 +133,7 @@ Forward deployed    ████████████████████
 
 <div align="center">
 
-| 9 | 391 | 53.9× | 8.71% | +20% / +14% | 7 | $0 |
+| 9 | 478 | 53.9× | 8.71% | +20% / +14% | 7 | $0 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | AI systems built from scratch | tests, CI green | faster than exact search (HNSW, synthetic) | trainable params (LoRA) | recall / accuracy at Google Maps | microservices, one schema rollout | API keys needed to run everything |
 
