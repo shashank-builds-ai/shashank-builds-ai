@@ -9,14 +9,14 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2600&pause=900&color=C9A227&center=true&vCenter=true&width=760&lines=24+systems.+Built+from+scratch.+Running+live.;AI+%C2%B7+Banking+%C2%B7+Healthcare+%C2%B7+Hardware;Design+for+failure.+Prove+it+with+1%2C301+tests.;Walmart+Global+Tech+%C2%B7+Google+%C2%B7+Microsoft" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2600&pause=900&color=C9A227&center=true&vCenter=true&width=760&lines=30+systems.+Built+from+scratch.+Running+live.;AI+%C2%B7+Banking+%C2%B7+Healthcare+%C2%B7+Hardware+%C2%B7+FDE+Business;Design+for+failure.+Prove+it+with+1%2C727+tests.;Walmart+Global+Tech+%C2%B7+Google+%C2%B7+Microsoft" alt="Typing intro"/>
 
 
 
 <img src="https://img.shields.io/badge/5%20Years-Data%20%2B%20ML%20Engineering-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="5 years"/>
 <img src="https://img.shields.io/badge/Walmart%20%C2%B7%20Google%20%C2%B7%20Microsoft-Shipped%20in%20Production-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="Walmart Google Microsoft"/>
 <img src="https://img.shields.io/badge/%2B20%25%20Recall%20%C2%B7%20%2B14%25%20Accuracy-Google%20Maps%20ML-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="Google Maps metrics"/>
-<img src="https://img.shields.io/badge/1%2C301%20Tests-24%20Systems%20%C2%B7%20CI%20Green-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="1301 tests"/>
+<img src="https://img.shields.io/badge/1%2C727%20Tests-30%20Systems%20%C2%B7%20Tests%20Passing-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="1727 tests"/>
 
 </div>
 
@@ -38,7 +38,7 @@ class Shashank:
 
 | 🧭 Ship end to end | 🛡️ Design for failure | 🔬 Prove it works |
 | :--- | :--- | :--- |
-| Discovery → contracts → pipelines → agents → APIs → observability | Fallback routing, circuit breakers, idempotency, audit trails, approval gates | 1,301 tests across 24 systems, CI green, evals with labelled sample data |
+| Discovery → contracts → pipelines → agents → APIs → observability | Fallback routing, circuit breakers, idempotency, audit trails, approval gates | 1,727 tests across 30 systems, evals with labelled sample data |
 
 ### 🧠 Built in layers — *how I architect AI systems*
 
@@ -69,7 +69,7 @@ flowchart LR
 
 ---
 
-## 🚀 24 systems. Built from scratch. Running live.
+## 🚀 30 systems. Built from scratch. Running live.
 
 <div align="center">
 
@@ -125,12 +125,24 @@ flowchart LR
 | 🗺️ *Anneal the Floorplan* — [**Chip Floorplan Placer**](https://github.com/shashank-builds-ai/chip-floorplan-placer) | Simulated-annealing EDA placement, HPWL, legalization, congestion grid | **44 tests** · HPWL −65.2% vs random (synthetic) |
 | ✅ *Prove the Testbench Can Fail* — [**Hardware Verification Testbench**](https://github.com/shashank-builds-ai/hardware-verification-testbench) | Constrained-random stimulus, coverage closure, scoreboards, bug injection | **59 tests** · 100% coverage on 3 DUTs |
 
+### 🧭 FDE Business Systems — *ship where the money leaks* (synthetic business data, labelled)
+
+| System | What it demonstrates | Proof |
+| :--- | :--- | :--- |
+| 🎫 *Route the Fire Before It Breaches* — [**Support Ticket Triage Copilot**](https://github.com/shashank-builds-ai/support-ticket-triage-copilot) | Category/severity classification, SLA breach risk, duplicate detection, skill routing, human-approval gate | **68 tests** · category 0.943 / SLA AUC 0.775 (synthetic) |
+| 💸 *Find the Money You Already Earned* — [**Revenue Leakage Detection Engine**](https://github.com/shashank-builds-ai/revenue-leakage-detection-engine) | Contract vs usage vs invoice reconciliation, six leakage categories with evidence, recovery queue | **49 tests** · recall 1.000, dollar capture 99.98% (synthetic) |
+| 🚢 *Expedite Only What Pays* — [**Supply Chain Delay Risk Engine**](https://github.com/shashank-builds-ai/supply-chain-delay-risk-engine) | Delay probability, stockout pricing, budget-constrained expedite decisions, supplier scorecards | **88 tests** · delay AUC 0.727 (synthetic) |
+| 🛟 *Save the Accounts Worth Saving* — [**Customer Churn Save Playbook Engine**](https://github.com/shashank-builds-ai/customer-churn-save-playbook-engine) | Explainable health/churn drivers, save-play selection under CSM capacity + discount budget, guardrails | **79 tests** · churn AUC 0.830 (synthetic) |
+| 🔧 *The Right Tech, With the Right Part* — [**Field Service Dispatch Optimizer**](https://github.com/shashank-builds-ai/field-service-dispatch-optimizer) | Skill/cert/parts/SLA feasibility, insertion + local-search optimization, unassigned-job diagnosis | **60 tests** · SLA 74.6% vs 57.6% baseline (synthetic) |
+| 🧳 *Cut Over Without the 2 A.M. Call* — [**Enterprise Data Migration Validator**](https://github.com/shashank-builds-ai/enterprise-data-migration-validator) | Schema mapping/coercion, referential integrity, entity resolution, cutover readiness gate, rollback plan | **82 tests** · defect F1 0.987 (synthetic) |
+
 ### 📚 Detailed documentation — *one deep-dive per category*
 
 - 🧠 [**AI Systems**](docs/ai-systems.md) — architecture, algorithms, measured metrics, interview talking points for all 9
 - 🏦 [**Banking & IAM**](docs/banking-iam.md) — fraud, ledger, policy engine, adaptive MFA
 - 🏥 [**Healthcare**](docs/healthcare.md) — FHIR, clinical NLP, readmission, sepsis, prior auth, claims
 - 🔩 [**Hardware & Chip**](docs/hardware-chip.md) — GPU simulation, fleet telemetry, RISC-V, EDA placement, verification
+- 🧭 [**FDE Business Systems**](docs/fde-business-systems.md) — support triage, revenue leakage, supply chain, churn, field dispatch, data migration
 
 > Every featured system runs **offline with no API keys**, so you can clone, test, and break it yourself in minutes.
 
@@ -171,13 +183,13 @@ Forward deployed    ████████████████████
 
 <div align="center">
 
-| 24 | 1,301 | 53.9× | 8.71% | +20% / +14% | 7 | $0 |
+| 30 | 1,727 | 53.9× | 8.71% | +20% / +14% | 7 | $0 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| systems built from scratch (AI · banking · healthcare · hardware) | tests | faster than exact search (HNSW, synthetic) | trainable params (LoRA) | recall / accuracy at Google Maps | microservices, one schema rollout | API keys needed to run everything |
+| systems built from scratch (AI · banking · healthcare · hardware · FDE business) | tests | faster than exact search (HNSW, synthetic) | trainable params (LoRA) | recall / accuracy at Google Maps | microservices, one schema rollout | API keys needed to run everything |
 
 </div>
 
-> Vector database internals, MCP protocol, autodiff + LoRA, agents, gateways, RAG — plus fraud engines, ledgers, IAM, FHIR pipelines, clinical NLP, GPU simulators, a RISC-V emulator and an EDA placer — **24 systems across AI, banking, healthcare and hardware, built by hand, tested, and running live.**
+> Vector database internals, MCP protocol, autodiff + LoRA, agents, gateways, RAG — plus fraud engines, ledgers, IAM, FHIR pipelines, clinical NLP, GPU simulators, a RISC-V emulator and an EDA placer — **30 systems across AI, banking, healthcare, hardware and FDE business problems, built by hand, tested, and running live.**
 
 
 ---
