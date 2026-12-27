@@ -16,7 +16,7 @@
 <img src="https://img.shields.io/badge/5%20Years-Data%20%2B%20ML%20Engineering-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="5 years"/>
 <img src="https://img.shields.io/badge/Walmart%20%C2%B7%20Google%20%C2%B7%20Microsoft-Shipped%20in%20Production-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="Walmart Google Microsoft"/>
 <img src="https://img.shields.io/badge/%2B20%25%20Recall%20%C2%B7%20%2B14%25%20Accuracy-Google%20Maps%20ML-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="Google Maps metrics"/>
-<img src="https://img.shields.io/badge/2%2C131%20Tests-31%20Systems%20%C2%B7%20Tests%20Passing-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="2131 tests"/>
+<img src="https://img.shields.io/badge/2%2C132%20Tests-31%20Systems%20%C2%B7%20Tests%20Passing-0B1220?style=flat-square&labelColor=16233F&color=C9A227" alt="2132 tests"/>
 
 </div>
 
@@ -38,7 +38,7 @@ class Shashank:
 
 | 🧭 Ship end to end | 🛡️ Design for failure | 🔬 Prove it works |
 | :--- | :--- | :--- |
-| Discovery → contracts → pipelines → agents → APIs → observability | Fallback routing, circuit breakers, idempotency, audit trails, approval gates | 2,131 tests across 31 systems, evals with labelled sample data |
+| Discovery → contracts → pipelines → agents → APIs → observability | Fallback routing, circuit breakers, idempotency, audit trails, approval gates | 2,132 tests across 31 systems, evals with labelled sample data |
 
 ### 🧠 Built in layers — *how I architect AI systems*
 
@@ -84,7 +84,7 @@ flowchart LR
 | System | What it demonstrates | Proof |
 | :--- | :--- | :--- |
 | 🤖 *A Crew That Asks Before It Acts* — [**Agent Orchestration System**](https://github.com/shashank-builds-ai/agent-orchestration-system) | Supervisor/specialist delegation, validated tool calling, persistent SQLite memory, resumable human approval | **78 tests** · CI ✅ |
-| 🔀 *When Providers Fail, Traffic Doesn't* — [**LLM Gateway with Fallback Routing**](https://github.com/shashank-builds-ai/llm-gateway-fallback-routing) | Provider failover, circuit breakers, per-team budgets, token-bucket rate limits, Prometheus metrics | **64 tests** · CI ✅ |
+| 🔀 *When Providers Fail, Traffic Doesn't* — [**LLM Gateway with Fallback Routing**](https://github.com/shashank-builds-ai/llm-gateway-fallback-routing) | Provider failover, circuit breakers, per-team budgets, token-bucket rate limits, Prometheus metrics | **65 tests** · CI ✅ |
 | 🔎 *Answers With Receipts* — [**RAG Pipeline with Hybrid Search**](https://github.com/shashank-builds-ai/rag-hybrid-search-pipeline) | BM25 + vector retrieval, reciprocal-rank fusion, reranking, verbatim-verified citations, refusal on unsupported questions | **72 tests** · CI ✅ |
 | 🧭 *Search at Graph Speed* — [**HNSW Vector Database**](https://github.com/shashank-builds-ai/hnsw-vector-database) | ANN graph index from scratch, metadata filtering, persistence, recall benchmark vs exact (0.955 @10k, 53.9× faster, synthetic) | **69 tests** · CI ✅ |
 | 🔌 *The Protocol Layer for Agents* — [**MCP Server Toolkit**](https://github.com/shashank-builds-ai/mcp-server-toolkit) | Model Context Protocol server + client from scratch — JSON-RPC, tools/resources/prompts, stdio + HTTP | **95 tests** · CI ✅ |
@@ -184,7 +184,7 @@ Forward deployed    ████████████████████
 
 <div align="center">
 
-| 31 | 2,131 | 53.9× | 8.71% | +20% / +14% | 7 | $0 |
+| 31 | 2,132 | 53.9× | 8.71% | +20% / +14% | 7 | $0 |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | systems built from scratch (AI · banking · healthcare · hardware · FDE · connected) | tests | faster than exact search (HNSW, synthetic) | trainable params (LoRA) | recall / accuracy at Google Maps | microservices, one schema rollout | API keys needed to run everything |
 
